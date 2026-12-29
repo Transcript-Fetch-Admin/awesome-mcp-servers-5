@@ -1,0 +1,17 @@
+{
+  "name": "TranscriptFetch",
+  "url": "https://transcriptfetch.com",
+  "description": "Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "transcripts",
+    "youtube",
+    "tiktok"
+  ],
+  "github": "https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true
+}
